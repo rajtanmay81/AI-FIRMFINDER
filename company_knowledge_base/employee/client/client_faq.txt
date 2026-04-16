@@ -1,0 +1,8 @@
+Q: What services does the company offer?
+A: The company provides software development, cloud solutions, and AI-based application development services.
+
+Q: How do you handle data security and intellectual property?
+A: The company follows industry-standard security practices and ensures that all project deliverables remain the intellectual property of the client.
+
+Q: Do you provide post-launch support?
+A: Yes, post-launch support and maintenance services are available based on client requirements.

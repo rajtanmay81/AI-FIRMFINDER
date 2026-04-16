@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic[email]
+sqlalchemy
+python-dotenv
+sentence-transformers
+faiss-cpu
+requests
+python-multipart
+email-validator
